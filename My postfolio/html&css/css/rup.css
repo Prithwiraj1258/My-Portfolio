@@ -1,0 +1,137 @@
+body{
+    background-color: rgb(195, 192, 192);
+    color:black;
+}
+.pic{
+    width: 100px;
+    /* color: rgb(43, 196, 196); */
+}
+.but{
+    background-color: rgb(148, 150, 152);
+}
+.txt{
+    color: aliceblue;
+}
+.info-card{
+    
+    grid-column: span 12;          /* card 6 column jure thakbe */
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding: 40px;
+    /* margin: auto; */
+    border: 1px solid gray;
+    border-radius: 10px;
+    background: rgb(58, 53, 53);
+    box-shadow: 0px 4px 15px rgb(60, 59, 58);
+}
+
+.info{
+    flex: 0 0 320px;
+    /*    ↑ ↑  ↑
+          │ │  └─ flex-basis  (শুরুতে কতটা জায়গা নেবে)
+          │ └──── flex-shrink (ছোট হবে কি না)
+          └────── flex-grow   (বাড়বে কি না) */  /* image er fixed width */
+}
+.img {
+    width: 240px;
+   
+}
+.info-img {
+    flex:1; 
+    /* flex-grow: 1;     ফাঁকা জায়গা থাকলে বড় হবে 
+flex-shrink: 1;   জায়গা কম হলে ছোট হবে 
+flex-basis: 0%;  শুরুর size 0 ধরে জায়গা ভাগ হবে */
+display:flex;
+justify-content:flex-end ;
+object-fit: contain;
+}
+.hi{
+    color:rgb(36, 165, 163);
+}
+/* .img{
+    width:100px;
+} */
+.skill{
+    color: aliceblue;
+    font-size:medium;
+}
+.description{
+    color: aliceblue;
+    font-size:small;
+}
+.butt button{
+    background-color: rgb(0, 170, 255);
+    color: aliceblue;
+}
+.project-card{
+    grid-column:span 10;          /* card 6 column jure thakbe */
+    display: flex;
+    flex-wrap:wrap;
+    align-items: center;
+    justify-content:space-between;
+    padding: 20px;
+    /* margin: auto; */
+    gap: 10px;;
+    border: 1px solid gray;
+    border-radius: 10px;
+    background: rgb(23, 22, 22);
+    box-shadow: 0px 4px 15px rgb(60, 59, 58);
+}
+.img-pro{
+   width:100%;
+   object-fit: contain;
+}
+.hi1{
+     color:rgb(36, 165, 163);
+     justify-content:flex-start;
+}
+.text{
+    color: aliceblue;
+}
+.Caption{
+    color: rgb(6, 235, 235);
+}
+.expertise{
+    color: rgb(238, 145, 58);
+}
+.university-det{
+    justify-content:flex-end;
+}
+.university{
+    color:white;
+    
+}
+.skill-card{
+    background: rgb(48, 5, 58);
+    box-shadow: 0px 4px 15px rgb(15, 14, 14);
+}
+.form-card{
+     align-items: center;
+    justify-content:space-between;
+    padding: 20px;
+        height:auto;
+    background: rgb(144, 135, 146);
+    box-shadow: 0px 4px 15px rgb(15, 14, 14);
+}
+.name1 input{
+    height: 100px;
+}
+.final{
+    background-color: antiquewhite;
+}
+.pn{
+    width: 100%;
+    justify-content:center;
+}
+.nav-card{
+    flex-wrap:wrap;
+    align-items: center;
+    
+    padding: 20px;
+    /* margin: auto; */
+    border: 1px solid gray;
+    border-radius: 10px;
+    background: rgb(23, 22, 22);
+    box-shadow: 0px 4px 15px rgb(60, 59, 58);
+}
